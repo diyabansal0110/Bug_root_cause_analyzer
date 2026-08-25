@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Kaushal files
+kaushal/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Trained model files
+bug-model-v4/
